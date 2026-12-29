@@ -154,3 +154,43 @@ footer h2
   color: rgb(210, 210, 210);
   font-size: 16px;
 }
+
+/* Fix deformed image */
+.card .carousel-item img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* Masonry photography gallery */
+.photo-gallery {
+    column-count: 3;
+    column-gap: 24px;
+}
+
+.photo-gallery > .col {
+    display: block;
+    width: 100%;
+    margin-bottom: 24px;
+    break-inside: avoid;
+}
+
+.photo-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Tablets */
+@media (max-width: 991px) {
+    .photo-gallery {
+        column-count: 2;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .photo-gallery {
+        column-count: 1;
+    }
+}

@@ -87,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "images/Super Kawaii Wolf Claws/SUPER KAWAII - WOLF BAR - 11282026 - 00000016.jpg",
             "images/Super Kawaii Wolf Claws/SUPER KAWAII - WOLF BAR - 11282026 - 00000012.jpg"
         ],
-        link: "https://drive.google.com/drive/folders/14v6AcmcrKxx3yDC6RN1GlNSLkwOuttXQ?usp=sharing"
+        link: "Super-Kawaii-Wolf.html"
     });
 
     createCard({
@@ -98,7 +98,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "images/PLXGUE WOLF CLAWS/WOLF BAR 11282026 - 00000014.jpg",
             "images/PLXGUE WOLF CLAWS/WOLF BAR 11282026 - 00000015.jpg"
         ],
-        link: "https://drive.google.com/drive/folders/1HMNvTEN04d8KOHzruZeC7UH6WlVu0sgU?usp=sharing"
+        link: "PLXGUE-Wolf.html"
     });
 
     createCard({
@@ -119,7 +119,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "images/Science World/ScienceWorld-03.webp",
             "images/Science World/ScienceWorld-02.webp"
         ],
-        link: "https://drive.google.com/drive/folders/1VDb_ouWnt832isyc3qxrmAZ9z3lGMcfI?usp=sharing"
+        link: "ScienceWorld.html"
     });
 
     createCard({
