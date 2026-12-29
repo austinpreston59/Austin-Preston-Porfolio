@@ -178,17 +178,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     createCard({
-        title: "Granville / Gastown",
-        description: "Vancouver, BC",
-        images: [
-            "images/Granville Gastown/Timeline 5_00_00_00_00.jpg",
-            "images/Granville Gastown/Timeline 5_00_00_05_00.jpg",
-            "images/Granville Gastown/Timeline 5_00_00_21_08.jpg"
-        ],
-        link: "Granville-Gastown-Photography.html"
-    });
-
-    createCard({
         title: "FateXY - Live at Take Your Time Back 01/30/26",
         description: "Vancouver, BC",
         images: [
