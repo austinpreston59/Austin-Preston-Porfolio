@@ -5,21 +5,18 @@ const cards = [
         img: "images/PLXGUE-SUKUNX-SKATE-PARK",
         link: "https://www.instagram.com/reel/DhO2euoT-vU/"
     },
-
     {
         title: "PLXGUE - LET ME IN | Performance Short",
         text: "Editor",
         img: "images/PLXGUE-LET-ME-IN-PERFORMANCE",
         link: "https://drive.google.com/file/d/1VVeDlzKtuEH_vI3iQepGi7n2-SkVWI3f/view?usp=sharing"
     },
-
     {
         title: "PLXGUE - LET ME IN | Roller Short",
         text: "Cinematographer, Editor",
         img: "images/PLXGUE-Roller",
         link: "https://drive.google.com/file/d/14yGhoS_lqNuMr5yEv_2gJgumDiT0XUMc/view?usp=sharing"
     },
-
     {
         title: "Connor Elgie - Autumn's Drowning (feat. Madi Jay) | Official Music Video",
         text: "Director, Cinematographer, Editor, Compositor, Colourist",
