@@ -2,19 +2,19 @@ const cards = [
     {
         title: "PLXGUE - SUKUNX | Skate Park Short",
         text: "Cinematographer, Editor",
-        img: "images/PLXGUE-SUKUNX-SKATE-PARK",
+        img: "images/PLXGUE-SUKUNX-SKATE-PARK.png",
         link: "https://www.instagram.com/reel/DhO2euoT-vU/"
     },
     {
         title: "PLXGUE - LET ME IN | Performance Short",
         text: "Editor",
-        img: "images/PLXGUE-LET-ME-IN-PERFORMANCE",
+        img: "images/PLXGUE-LET-ME-IN-PERFORMANCE.png",
         link: "https://drive.google.com/file/d/1VVeDlzKtuEH_vI3iQepGi7n2-SkVWI3f/view?usp=sharing"
     },
     {
         title: "PLXGUE - LET ME IN | Roller Short",
         text: "Cinematographer, Editor",
-        img: "images/PLXGUE-Roller",
+        img: "images/PLXGUE-Roller.png",
         link: "https://drive.google.com/file/d/14yGhoS_lqNuMr5yEv_2gJgumDiT0XUMc/view?usp=sharing"
     },
     {
